@@ -21,3 +21,9 @@
 ## 🔥 Streak
 
 ![Streak](https://streak-stats.demolab.com?varunsharma2005-kccitm&theme=tokyonight)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=varunsharma2005-kccitm&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=varunsharma2005-kccitm&layout=compact&theme=tokyonight)
+
+![Streak](https://streak-stats.demolab.com?user=varunsharma2005-kccitm&theme=tokyonight)
