@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi 👋, I'm Varun Sharma
 
-<!--
-**varunsharma2005-kccitm/VarunSharma2005-kccitm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Python Developer
+🌱 Learning DSA & AI
+🚀 Building Projects
+📫 Reach me: your@email.com
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- Python
+- Tkinter
+- Git & GitHub
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=varunsharma2005-kccitm&show_icons=true&theme=tokyonight)
+
+## 🔥 Streak
+
+![Streak](https://streak-stats.demolab.com?varunsharma2005-kccitm&theme=tokyonight)
