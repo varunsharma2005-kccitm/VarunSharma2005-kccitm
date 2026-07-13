@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="ChatGPT%20Image%20Jul%2013,%202026,%2009_57_56%20AM.png" width="100%">
+</p>
 # Hi 👋, I'm Varun Sharma
 
 💻 Python Developer
