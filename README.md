@@ -3,7 +3,7 @@
 💻 Python Developer
 🌱 Learning DSA & AI
 🚀 Building Projects
-📫 Reach me: your@email.com
+📫 Reach me: varunarelaji123@gmail.com
 
 ## 🛠️ Skills
 - Python
